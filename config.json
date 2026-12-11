@@ -1,12 +1,12 @@
 {
   "wifi": {
-    "ssid": "Access Public RT 01 & Access Public RT 01 2",
-    "password": "No Password"
+    "ssid": "WIFI FREE",
+    "password": "wifilemot"
   },
   "network": {
     "status": "online",
     "type": "Public WiFi",
-    "speed": "Tergantung jarak & kondisi perangkat 30 Mbps"
+    "speed": "Tergantung jarak anda jika lemot jangan komplen harus bersyukur"
   },
   "announcement": "Selamat datang di Warcot Wifi Public! Nikmati koneksi internet gratis.",
   "rules": [
@@ -15,5 +15,5 @@
     "Gunakan dengan bijak dan jangan berlebihan",
     "Hormati pengguna lain"
   ],
-  "last_updated": "2026-06-03"
+  "last_updated": "2026-12-11"
 }
