@@ -6,9 +6,9 @@
   "network": {
     "status": "online",
     "type": "Public WiFi",
-    "speed": "Tergantung jarak anda jika lemot jangan komplen harus bersyukur"
+    "speed": "Tergantung jarak Router & Perangkat"
   },
-  "announcement": "Selamat datang di Warcot Wifi Public! Nikmati koneksi internet gratis.",
+  "announcement": "Selamat datang di Warcot Wifi Public! Nikmati koneksi internet gratis. Jika lemot yauda karna WIFI FREE",
   "rules": [
     "Dilarang mengakses konten ilegal",
     "Dilarang melakukan aktivitas yang melanggar hukum",
